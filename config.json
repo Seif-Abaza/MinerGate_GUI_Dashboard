@@ -1,0 +1,8 @@
+{
+    "server_url": "http://localhost:8080",
+    "api_key": "",
+    "refresh_interval": 5,
+    "auto_refresh": true,
+    "plugin_path": "./plugins",
+    "log_level": "info"
+}
